@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "SafeVisit",
+    "version": "1.0",
+    "description": "Premium real-time website safety verification.",
+    "permissions": [
+        "activeTab",
+        "storage",
+        "tabs"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "icons": {
+        "128": "icon.png"
+    }
+}

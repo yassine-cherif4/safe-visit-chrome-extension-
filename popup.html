@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeVisit</title>
+    <link rel="stylesheet" href="popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="shield-icon">🛡️</span>
+                <h1>SafeVisit</h1>
+            </div>
+            <div class="status-badge" id="mainStatusBadge">Scanning...</div>
+        </header>
+
+        <main>
+            <div class="score-card">
+                <div class="circular-progress">
+                    <div class="value-container" id="safetyScore">--%</div>
+                </div>
+                <p class="score-label">Safety Score</p>
+            </div>
+
+            <div class="details-list">
+                <div class="detail-item" id="httpsCheck">
+                    <span class="icon">🔒</span>
+                    <div class="text">
+                        <h3>Connection</h3>
+                        <p>Checking SSL status...</p>
+                    </div>
+                    <span class="result-icon">⏳</span>
+                </div>
+                <div class="detail-item" id="urlCheck">
+                    <span class="icon">🌐</span>
+                    <div class="text">
+                        <h3>Domain Analysis</h3>
+                        <p>Scanning URL patterns...</p>
+                    </div>
+                    <span class="result-icon">⏳</span>
+                </div>
+                <div class="detail-item" id="reputationCheck">
+                    <span class="icon">⭐</span>
+                    <div class="text">
+                        <h3>Reputation</h3>
+                        <p>Loading database...</p>
+                    </div>
+                    <span class="result-icon">⏳</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="url-display" id="currentUrl">Fetching URL...</div>
+            <p class="attribution">Powered by Yassine Cherif</p>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
